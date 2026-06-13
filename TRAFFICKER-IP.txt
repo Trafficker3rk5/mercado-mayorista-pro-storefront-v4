@@ -1,0 +1,14 @@
+Tema: MM NeonBulk Pro Style Pack
+Versión: 3.2.2
+Autor: Trafficker.com.mx
+Author URI: https://trafficker.com.mx
+Propiedad / uso autorizado: MercadoMayorista.com.mx
+Licencia: Comercial propietaria - Todos los derechos reservados
+Compatibilidad declarada: WooCommerce, HPOS, WooCommerce Blocks, arquitectura preparada para multivendedor.
+
+Notas de blindaje:
+- Metadatos de style.css actualizados a Trafficker.com.mx.
+- Constantes internas de autor/licencia agregadas en functions.php.
+- Panel administrativo: Apariencia > Propiedad del tema.
+- Firma HTML administrativa/técnica no invasiva en wp_head.
+- Eliminados overrides WooCommerce de /woocommerce/ para evitar avisos de plantillas obsoletas.

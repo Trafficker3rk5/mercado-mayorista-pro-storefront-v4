@@ -1,0 +1,10 @@
+
+/* Editor styles – keep parity with frontend */
+:root{
+  --nb-accent: #25D366;
+  --nb-accent2: #7C3AED;
+}
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Noto Sans", Arial;
+}
+a{ color: var(--nb-accent2); }
